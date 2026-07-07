@@ -25,14 +25,14 @@ export const CatalogPage = () => {
     filteredSalons = [...filteredSalons].sort((a, b) => b.rating - a.rating);
   } else if (sortBy === 'price-low') {
     filteredSalons = [...filteredSalons].sort((a, b) => {
-      const priceA = parseInt(a.services[0]?.match(/\d+/) || '0');
-      const priceB = parseInt(b.services[0]?.match(/\d+/) || '0');
+      const priceA = parseInt(String(a.services[0]?.match(/\d+/)?.[0] ?? '0'), 10);
+      const priceB = parseInt(String(b.services[0]?.match(/\d+/)?.[0] ?? '0'), 10);
       return priceA - priceB;
     });
   } else if (sortBy === 'price-high') {
     filteredSalons = [...filteredSalons].sort((a, b) => {
-      const priceA = parseInt(a.services[0]?.match(/\d+/) || '0');
-      const priceB = parseInt(b.services[0]?.match(/\d+/) || '0');
+      const priceA = parseInt(String(a.services[0]?.match(/\d+/)?.[0] ?? '0'), 10);
+      const priceB = parseInt(String(b.services[0]?.match(/\d+/)?.[0] ?? '0'), 10);
       return priceB - priceA;
     });
   } else if (sortBy === 'newest') {

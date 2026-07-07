@@ -5,7 +5,7 @@ import { FiBell, FiPlus, FiArrowUp, FiArrowDown, FiChevronLeft, FiChevronRight }
 
 export const DashboardPage = () => {
   const [selectedDate, setSelectedDate] = useState(27);
-  const [currentMonth, setCurrentMonth] = useState('Aprel 2026');
+  const [currentMonth] = useState('Aprel 2026');
 
   const statCards = [
     { label: 'Bugungi bronlar', value: '48', change: '+12%', icon: '📅', color: 'purple' },

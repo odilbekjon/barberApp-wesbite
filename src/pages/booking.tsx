@@ -8,7 +8,6 @@ import { FiArrowLeft, FiCreditCard, FiLock } from 'react-icons/fi';
 export const BookingPage = () => {
   const { salonId } = useParams();
   const navigate = useNavigate();
-  const [currentStep, setCurrentStep] = useState(3);
   const [selectedTime, setSelectedTime] = useState('12:00');
   const [selectedDate, setSelectedDate] = useState('29');
 
@@ -163,7 +162,6 @@ export const BookingPage = () => {
                   <FiArrowLeft /> Orqaga
                 </button>
                 <button
-                  onClick={() => setCurrentStep(4)}
                   className="px-8 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition-colors flex items-center gap-2"
                 >
                   <FiCreditCard /> Depozit to'lash

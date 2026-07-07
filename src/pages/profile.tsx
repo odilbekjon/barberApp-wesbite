@@ -1,12 +1,10 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import Header from '../components/Header/Header';
 import Footer from '../components/Footer/Footer';
 import { bookings } from '../constants/bookings';
 import { FiCalendar, FiBell, FiHeart, FiStar, FiSettings, FiLogOut } from 'react-icons/fi';
 
 export const ProfilePage = () => {
-  const navigate = useNavigate();
   const [activeFilter, setActiveFilter] = useState<'all' | 'upcoming' | 'completed' | 'cancelled'>('all');
   const [activeMenu, setActiveMenu] = useState<'bookings' | 'notifications'>('bookings');
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Header from '../components/Header/Header';
 import Footer from '../components/Footer/Footer';
-import { FiChevronLeft, FiChevronRight, FiCheck, FiX, FiEye } from 'react-icons/fi';
+import { FiCheck, FiX, FiEye } from 'react-icons/fi';
 
 export const AdminPage = () => {
   const [paymentFilter, setPaymentFilter] = useState<'all' | 'click' | 'payme'>('all');
